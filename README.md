@@ -6,3 +6,5 @@ Samedi 19 Décembre 2026, je tombe sur un post https://social.sciences.re/@david
 - Fichier Theming
 - Fichier Astres 
 - Fichier Zone d'observation
+
+![](visibilite_planetes_cayenne_2026-12-20.svg)
