@@ -1,0 +1,63 @@
+# =============================================================================
+# Thème visuel pour la carte polaire de visibilité des planètes
+# =============================================================================
+
+police:
+  famille: "sans-serif"
+  liste:
+    - "Roboto Condensed"
+    - "Roboto"
+    - "DejaVu Sans"
+  capstyle: "butt"
+
+couleurs:
+  nuit: "#10171d"            # disque de fond de rayon R (ou "none" si tout transparent)
+  jour: "#35484f"
+  crepuscule:
+    astronomique: "#b7a496"  # -18°
+    nautique: "#b7a496"      # -12°
+    civil: "#b7a496"         # -6°
+  cercle_central:
+    fond: "#8d4c14"
+    contour: "k"
+  grille: "#d0c09e"
+  croix_centre: "white"
+  heures: "#8A95A5"          # graduations 0h..23h plus discrètes
+  soleil:
+    point: "gold"
+    bord: "k"
+    texte: "gray"
+  texte_infos: "white"     # contraste sur fond central clair (ex. "white" si fond sombre)
+
+epaisseurs:
+  arc_astre: 3.0
+  grille: 0.3
+  secteur_fond: 1.7
+  cercle_central: 1.7
+  point_soleil_bord: 0.4
+  point_astre_bord: 0.6
+
+tailles:
+  figure: [5, 5]
+  point_soleil: 20
+  point_astre: 20
+  pad_heures: -2
+  police_heures: 8.5
+  police_infos: 8.0
+  police_legende: 9.0
+  police_duree: 9.0
+  police_lever_coucher: 8.5
+  decalage_texte_soleil: 0.25
+
+legende:
+  x: 0.45
+  y_depart: 0.57
+  pas_y: 0.032
+
+infos:
+  x: 0.50
+  y: 0.65
+
+export:
+  dpi: 300
+  transparent: true

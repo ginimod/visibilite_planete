@@ -1,0 +1,5 @@
+name: Madrid
+latitude: 49.5        # degrés (positif = Nord, négatif = Sud)
+longitude: 0.11       # degrés (positif = Est, négatif = Ouest)
+altitude: 20          # en mètres
+fuseau: "Europe/Madrid"  # ex: "Europe/Paris", "Europe/London"

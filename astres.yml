@@ -1,0 +1,29 @@
+Mercure:
+  couleur: "#0D3B66"
+  nom_skyfield: "mercury"
+  afficher: true
+
+Vénus:
+  couleur: "#1D5B8C"
+  nom_skyfield: "venus"
+  afficher: true
+
+Lune:
+  couleur: "#2E7DAF"
+  nom_skyfield: "moon"
+  afficher: true
+
+Mars:
+  couleur: "#469FD0"
+  nom_skyfield: "mars"
+  afficher: true
+
+Jupiter:
+  couleur: "#64B5E5"
+  nom_skyfield: "jupiter barycenter"
+  afficher: true
+
+Saturne:
+  couleur: "#8ECAE6"
+  nom_skyfield: "saturn barycenter"
+  afficher: true

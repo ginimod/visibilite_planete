@@ -1,0 +1,5 @@
+name: Cayenne
+latitude: 4.9224      # degrés (positif = Nord, négatif = Sud)
+longitude: -52.3135   # degrés (positif = Est, négatif = Ouest)
+altitude: 9           # en mètres
+fuseau: "America/Cayenne"

@@ -1,0 +1,5 @@
+name: Martinique
+latitude: 14.6415     # degrés (positif = Nord, négatif = Sud)
+longitude: -61.0242   # degrés (positif = Est, négatif = Ouest)
+altitude: 10          # en mètres
+fuseau: "America/Martinique"
